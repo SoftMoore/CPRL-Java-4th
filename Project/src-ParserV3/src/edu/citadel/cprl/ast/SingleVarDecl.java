@@ -168,7 +168,7 @@ public final class SingleVarDecl extends InitialDecl implements VariableDecl
                     // initializer must be a constant value with string type
                     var constValue = (ConstValue) initializers.get(j);
                     assert matchTypes(stringType, constValue);
-                  if (stringType.size() > constValue.size())
+                    if (stringType.size() > constValue.size())
                       {
                         var numBytes = stringType.size() - constValue.size();
                         initializers.add(++j, new Padding(numBytes));
