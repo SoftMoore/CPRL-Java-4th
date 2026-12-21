@@ -4,6 +4,7 @@ rem
 rem Test all correct and incorrect CPRL examples.
 rem
 
+rem set config environment variables locally
 setlocal
 call cprl_config.cmd
 
